@@ -209,6 +209,7 @@ const defaultReleaseRepo = 'galateainteractive/Diorama-MR-Mods-Releases';
 const releaseRequests = new Map();
 const releaseAssetMatchers = {
   installer: (name) => /installer.*\.exe$/i.test(name),
+  'installer-checksum': (name) => /installer.*\.exe\.sha256$/i.test(name),
   apk: (name) => /\.apk$/i.test(name),
   checksum: (name) => /^(?:sha256.*\.txt|.*\.sha256)$/i.test(name),
   source: (name) => /source.*\.zip$/i.test(name),
